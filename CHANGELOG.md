@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.1.9](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.8...comfyui-output-swap-v0.1.9) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.65.1 ([#43](https://github.com/laurigates/comfyui-output-swap/issues/43)) ([7f80ce0](https://github.com/laurigates/comfyui-output-swap/commit/7f80ce035ecf05615c1b3dd0dd011acd1481523e))
+
+
+### Documentation
+
+* document native Shift-drag for moving an output's links ([#39](https://github.com/laurigates/comfyui-output-swap/issues/39)) ([7226ce9](https://github.com/laurigates/comfyui-output-swap/commit/7226ce991c47807de1ccf7259021173aa3a69df9))
+* document native Shift-drag for moving an output's links ([#41](https://github.com/laurigates/comfyui-output-swap/issues/41)) ([7226ce9](https://github.com/laurigates/comfyui-output-swap/commit/7226ce991c47807de1ccf7259021173aa3a69df9))
+
+
+### Miscellaneous
+
+* **deps:** update dependency virtualenv to v21.14.13 [security] ([#42](https://github.com/laurigates/comfyui-output-swap/issues/42)) ([d967e15](https://github.com/laurigates/comfyui-output-swap/commit/d967e15d6885336a0962e7c4c259b48d6c7d9244))
+
 ## [0.1.8](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.7...comfyui-output-swap-v0.1.8) (2026-11-26)
 
 
