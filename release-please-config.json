@@ -6,7 +6,14 @@
       "package-name": "comfyui-output-swap",
       "changelog-path": "CHANGELOG.md",
       "bump-minor-pre-major": true,
-      "bump-patch-for-minor-pre-major": true
+      "bump-patch-for-minor-pre-major": true,
+      "extra-files": [
+        {
+          "type": "toml",
+          "path": "uv.lock",
+          "jsonpath": "$.package[?(@.name==='comfyui-output-swap' || @.name.value==='comfyui-output-swap')].version"
+        }
+      ]
     }
   },
   "pull-request-title-pattern": "chore: release ${version}",
