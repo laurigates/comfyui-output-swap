@@ -74,6 +74,10 @@ jobs:
         uses: astral-sh/setup-uv@v7
       - name: Set up Python
         run: uv python install 3.12
+      # `uv run` re-locks a stale uv.lock silently. This fails instead, so a
+      # release PR whose uv.lock missed the version bump shows red.
+      - name: Verify lockfile is current
+        run: uv lock --check
       - name: Run tests
         run: uv run --group dev pytest -v
 
