@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.10](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.9...comfyui-output-swap-v0.1.10) (2026-12-04)
+
+
+### Miscellaneous
+
+* sync uv.lock's own version with pyproject.toml (0.1.9) ([a829b0e](https://github.com/laurigates/comfyui-output-swap/commit/a829b0e329a1165448f8c17864e200bc2f5fd692))
+
 ## [0.1.9](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.8...comfyui-output-swap-v0.1.9) (2026-11-30)
 
 
