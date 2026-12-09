@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.11](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.10...comfyui-output-swap-v0.1.11) (2026-12-09)
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#49](https://github.com/laurigates/comfyui-output-swap/issues/49)) ([fe4ff29](https://github.com/laurigates/comfyui-output-swap/commit/fe4ff292f032674af353f5d21ecff81ebae557bb))
+
 ## [0.1.10](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.9...comfyui-output-swap-v0.1.10) (2026-12-04)
 
 
