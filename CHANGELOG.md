@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.12](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.11...comfyui-output-swap-v0.1.12) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update dependency playwright to v1.65.2 ([#48](https://github.com/laurigates/comfyui-output-swap/issues/48)) ([ee02cdd](https://github.com/laurigates/comfyui-output-swap/commit/ee02cdd8ea1e4365a7e8a4d49c359df7c650ae8a))
+
+
+### Miscellaneous
+
+* **claude:** reconcile Claude Code config with the repo baseline ([#52](https://github.com/laurigates/comfyui-output-swap/issues/52)) ([b44d454](https://github.com/laurigates/comfyui-output-swap/commit/b44d4546dde2d0b9130087916120d5a2b8de728b))
+
 ## [0.1.11](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.10...comfyui-output-swap-v0.1.11) (2026-12-09)
 
 
