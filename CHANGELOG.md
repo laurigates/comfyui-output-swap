@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.13](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.12...comfyui-output-swap-v0.1.13) (2026-12-24)
+
+
+### Miscellaneous
+
+* **deps:** update all non-major dependencies ([#34](https://github.com/laurigates/comfyui-output-swap/issues/34)) ([808daa3](https://github.com/laurigates/comfyui-output-swap/commit/808daa3b39523b59db7e3a37136a346b1c74c678))
+
 ## [0.1.12](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.11...comfyui-output-swap-v0.1.12) (2026-12-18)
 
 
