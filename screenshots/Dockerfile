@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1.29
 #
 # Single-stage build for the README screenshot generator. Base image: the
-# official Playwright image (Node 22 + Chromium pre-installed). On top we
+# official Playwright image (Node + Chromium pre-installed). On top we
 # install Python + clone a pinned ComfyUI release + CPU-only torch + ComfyUI's
 # requirements. The entrypoint boots ComfyUI headless on :8188, waits for
 # /system_stats, then runs the Playwright driver which writes /out/takeover.png.
@@ -43,9 +43,10 @@ RUN pip install --index-url https://download.pytorch.org/whl/cpu \
 
 WORKDIR /opt/screenshots
 COPY screenshots/package.json /opt/screenshots/package.json
-# Chromium is pre-installed in the Playwright base image, so we only need the
-# npm dependency for the driver script itself.
-RUN npm install --omit=dev
+# The base image has the Chromium of its own Playwright version, and Renovate
+# can bump the npm package alone. `install` does nothing while the two match and
+# downloads the right browser when they do not.
+RUN npm install --omit=dev && npx --no-install playwright install chromium
 
 # The pack lives under custom_nodes/ with the canonical directory name. This
 # name is the served URL prefix (/extensions/comfyui-output-swap/), so don't rename it.
