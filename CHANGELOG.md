@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.15](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.14...comfyui-output-swap-v0.1.15) (2026-12-26)
+
+
+### Miscellaneous
+
+* adopt the shared tooling standard ([#60](https://github.com/laurigates/comfyui-output-swap/issues/60)) ([95392b8](https://github.com/laurigates/comfyui-output-swap/commit/95392b8de9be5a879724bdf40b4e1d21bb216e1f))
+
 ## [0.1.14](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.13...comfyui-output-swap-v0.1.14) (2026-12-25)
 
 
