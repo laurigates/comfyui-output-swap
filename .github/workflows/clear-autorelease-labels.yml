@@ -12,7 +12,8 @@ permissions:
 jobs:
   clear-labels:
     name: Remove stale autorelease labels
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
+    timeout-minutes: 10
     steps:
       - name: Remove autorelease:pending / autorelease:tagged from merged PRs
         env:
