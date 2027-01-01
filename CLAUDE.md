@@ -18,7 +18,7 @@ A ComfyUI usability pack in the *canvas-behavior* vein: instead of intercepting 
 | `web/dist/` | **Generated** by `bun run build`, committed (tracked) so git clone/update carries it. ComfyUI serves it at `/extensions/comfyui-output-swap/`. |
 | `pyproject.toml` | Comfy Registry metadata. `PublisherId` + `version` are the fields you touch; `[tool.comfy] includes = ["web/dist"]` force-ships the built output. |
 | `tsconfig.json` / `biome.json` / `knip.json` | Strict TS config, Biome lint/format, knip dead-code. |
-| `.github/workflows/` | `ci.yml` (tsc+build/biome/vitest/ruff/pytest/gitleaks), `publish.yml` (builds then publishes on version bump), `release-please.yml`. |
+| `.github/workflows/` | `ci.yml` (tsc+build/biome/vitest/ruff/pytest/gitleaks), `publish.yml` (builds then publishes when a GitHub release is published), `release-please.yml`. |
 | `tests/js/` | Vitest suite importing the `.ts` source directly. `tests/test_init.py` is a pytest loader-stub smoke test. |
 | `justfile` | `build`, `lint`, `format`, `test`, `check` recipes — the local CI gate. |
 
