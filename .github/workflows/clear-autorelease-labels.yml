@@ -1,29 +1,29 @@
-name: "Release: clear autorelease labels"
+name: "Maintenance: clear autorelease labels"
+
+# Thin caller for the org reusable workflow. See
+# laurigates/.github/.github/workflows/reusable-clear-autorelease-labels.yml
+# for what this does and when to run it (manual escape hatch for a clogged
+# release-please pipeline).
 
 on:
-  release:
-    types: [published]
-  workflow_dispatch: {}
-
-permissions:
-  contents: read
-  pull-requests: write
+  workflow_dispatch:
+    inputs:
+      label:
+        description: "Label to strip from closed PRs"
+        default: "autorelease: pending"
+        required: false
+      dry_run:
+        description: "List matches without removing the label"
+        type: boolean
+        default: false
 
 jobs:
   clear-labels:
-    name: Remove stale autorelease labels
-    runs-on: ubuntu-slim
-    timeout-minutes: 10
-    steps:
-      - name: Remove autorelease:pending / autorelease:tagged from merged PRs
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          REPO: ${{ github.repository }}
-        run: |
-          for label in "autorelease: pending" "autorelease: tagged"; do
-            prs=$(gh pr list -R "$REPO" --state all --label "$label" --json number --jq '.[].number')
-            for pr in $prs; do
-              echo "clearing '$label' from PR #$pr"
-              gh pr edit -R "$REPO" "$pr" --remove-label "$label" || true
-            done
-          done
+    uses: laurigates/.github/.github/workflows/reusable-clear-autorelease-labels.yml@main
+    permissions:
+      contents: read
+      issues: write
+      pull-requests: write
+    with:
+      label: ${{ inputs.label }}
+      dry_run: ${{ inputs.dry_run }}
