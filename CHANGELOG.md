@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.16](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.15...comfyui-output-swap-v0.1.16) (2027-01-02)
+
+
+### Miscellaneous
+
+* **deps:** pin dependencies ([#32](https://github.com/laurigates/comfyui-output-swap/issues/32)) ([6ae2de1](https://github.com/laurigates/comfyui-output-swap/commit/6ae2de1a845f5042c6de41ecd08a9ebc020de9ee))
+
 ## [0.1.15](https://github.com/laurigates/comfyui-output-swap/compare/comfyui-output-swap-v0.1.14...comfyui-output-swap-v0.1.15) (2026-12-26)
 
 
